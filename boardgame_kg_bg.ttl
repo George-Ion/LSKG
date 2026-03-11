@@ -1,0 +1,133 @@
+@prefix lskg: <https://example.org/lskg#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+lskg:cognitiveAtlasConcept a owl:ObjectProperty ;
+    rdfs:domain lskg:CognitiveTask ;
+    rdfs:range owl:Thing .
+
+lskg:improvesGoal a owl:ObjectProperty ;
+    rdfs:domain schema:Mechanic ;
+    rdfs:range lskg:TherapeuticGoal .
+
+lskg:reifiesMechanic a owl:ObjectProperty ;
+    rdfs:domain rdf:Statement ;
+    rdfs:range schema:Mechanic .
+
+lskg:requiresTask a owl:ObjectProperty ;
+    rdfs:domain schema:Mechanic ;
+    rdfs:range lskg:CognitiveTask .
+
+lskg:semanticSimilarityScore a owl:DatatypeProperty ;
+    rdfs:domain rdf:Statement ;
+    rdfs:range xsd:double .
+
+lskg:sourceResearch a owl:DatatypeProperty ;
+    rdfs:domain rdf:Statement ;
+    rdfs:range xsd:string .
+
+lskg:triggersConstraint a owl:ObjectProperty ;
+    rdfs:domain schema:Mechanic ;
+    rdfs:range lskg:UserConstraint .
+
+schema:amazonPrice a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:decimal .
+
+schema:avgRating a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:decimal .
+
+schema:complexity a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:decimal .
+
+schema:description a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:string .
+
+schema:hasArtist a owl:ObjectProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range schema:Artist .
+
+schema:hasCategory a owl:ObjectProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range schema:Category .
+
+schema:hasDesigner a owl:ObjectProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range schema:Designer .
+
+schema:hasFamily a owl:ObjectProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range schema:Family .
+
+schema:hasMechanic a owl:ObjectProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range schema:Mechanic .
+
+schema:hasPublisher a owl:ObjectProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range schema:Publisher .
+
+schema:maxPlayers a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:integer .
+
+schema:maxPlaytime a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:integer .
+
+schema:minPlayers a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:integer .
+
+schema:minPlaytime a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:integer .
+
+schema:minimumAge a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:integer .
+
+schema:name a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:string .
+
+schema:rankOverall a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:integer .
+
+schema:releaseYear a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:gYear .
+
+schema:url a owl:DatatypeProperty ;
+    rdfs:domain schema:BoardGame ;
+    rdfs:range xsd:anyURI .
+
+lskg:TherapeuticGoal a owl:Class .
+
+lskg:UserConstraint a owl:Class .
+
+schema:Artist a owl:Class .
+
+schema:Category a owl:Class .
+
+schema:Designer a owl:Class .
+
+schema:Family a owl:Class .
+
+schema:Publisher a owl:Class .
+
+lskg:CognitiveTask a owl:Class .
+
+rdf:Statement lskg:reifiesMechanic schema:Mechanic .
+
+schema:Mechanic a owl:Class .
+
+schema:BoardGame a owl:Class .
+

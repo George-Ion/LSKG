@@ -1,0 +1,1712 @@
+{
+  "Acting": {
+    "Working Memory": 0.0875,
+    "Cognitive Flexibility": 0.0723,
+    "Fluid Intelligence": 0.0648,
+    "Theory of Mind": 0.1397,
+    "Social Communication": 0.117,
+    "Visuospatial Processing": 0.1216,
+    "Executive Planning": 0.0957
+  },
+  "Action / Event": {
+    "Working Memory": 0.0859,
+    "Cognitive Flexibility": 0.0379,
+    "Fluid Intelligence": 0.0323,
+    "Theory of Mind": 0.0449,
+    "Social Communication": 0.0622,
+    "Visuospatial Processing": 0.0693,
+    "Executive Planning": 0.1004
+  },
+  "Action Drafting": {
+    "Working Memory": 0.2241,
+    "Cognitive Flexibility": 0.2178,
+    "Fluid Intelligence": 0.1619,
+    "Theory of Mind": 0.1231,
+    "Social Communication": 0.1227,
+    "Visuospatial Processing": 0.1882,
+    "Executive Planning": 0.5356
+  },
+  "Action Points": {
+    "Working Memory": 0.1421,
+    "Cognitive Flexibility": 0.0811,
+    "Fluid Intelligence": 0.0428,
+    "Theory of Mind": 0.0934,
+    "Social Communication": 0.1137,
+    "Visuospatial Processing": 0.0942,
+    "Executive Planning": 0.1046
+  },
+  "Action Queue": {
+    "Working Memory": 0.2286,
+    "Cognitive Flexibility": 0.1805,
+    "Fluid Intelligence": 0.127,
+    "Theory of Mind": 0.1104,
+    "Social Communication": 0.0919,
+    "Visuospatial Processing": 0.159,
+    "Executive Planning": 0.5671
+  },
+  "Action Retrieval": {
+    "Working Memory": 0.1599,
+    "Cognitive Flexibility": 0.1145,
+    "Fluid Intelligence": 0.0678,
+    "Theory of Mind": 0.0589,
+    "Social Communication": 0.0793,
+    "Visuospatial Processing": 0.1544,
+    "Executive Planning": 0.1157
+  },
+  "Action Timer": {
+    "Working Memory": 0.1317,
+    "Cognitive Flexibility": 0.0964,
+    "Fluid Intelligence": 0.0721,
+    "Theory of Mind": 0.0579,
+    "Social Communication": 0.0596,
+    "Visuospatial Processing": 0.0767,
+    "Executive Planning": 0.1261
+  },
+  "Advantage Token": {
+    "Working Memory": 0.0079,
+    "Cognitive Flexibility": 0.0626,
+    "Fluid Intelligence": -0.0206,
+    "Theory of Mind": -0.0161,
+    "Social Communication": 0.0155,
+    "Visuospatial Processing": 0.0407,
+    "Executive Planning": -0.0231
+  },
+  "Alliances": {
+    "Working Memory": -0.0492,
+    "Cognitive Flexibility": 0.0274,
+    "Fluid Intelligence": -0.019,
+    "Theory of Mind": 0.0264,
+    "Social Communication": 0.1457,
+    "Visuospatial Processing": -0.0521,
+    "Executive Planning": -0.0005
+  },
+  "Area Majority / Influence": {
+    "Working Memory": -0.0553,
+    "Cognitive Flexibility": -0.0394,
+    "Fluid Intelligence": -0.0231,
+    "Theory of Mind": 0.0211,
+    "Social Communication": 0.0297,
+    "Visuospatial Processing": -0.0033,
+    "Executive Planning": -0.0327
+  },
+  "Area Movement": {
+    "Working Memory": 0.147,
+    "Cognitive Flexibility": 0.1157,
+    "Fluid Intelligence": 0.0896,
+    "Theory of Mind": 0.0355,
+    "Social Communication": 0.0151,
+    "Visuospatial Processing": 0.4792,
+    "Executive Planning": 0.1928
+  },
+  "Area-Impulse": {
+    "Working Memory": 0.04,
+    "Cognitive Flexibility": 0.0227,
+    "Fluid Intelligence": 0.0352,
+    "Theory of Mind": 0.039,
+    "Social Communication": -0.002,
+    "Visuospatial Processing": 0.0918,
+    "Executive Planning": 0.0467
+  },
+  "Auction / Bidding": {
+    "Working Memory": 0.0177,
+    "Cognitive Flexibility": 0.0125,
+    "Fluid Intelligence": 0.0409,
+    "Theory of Mind": 0.1165,
+    "Social Communication": 0.3045,
+    "Visuospatial Processing": 0.0142,
+    "Executive Planning": 0.0284
+  },
+  "Auction Compensation": {
+    "Working Memory": 0.0291,
+    "Cognitive Flexibility": -0.0263,
+    "Fluid Intelligence": 0.0006,
+    "Theory of Mind": 0.0369,
+    "Social Communication": 0.1367,
+    "Visuospatial Processing": -0.0534,
+    "Executive Planning": -0.0419
+  },
+  "Auction: Dutch": {
+    "Working Memory": 0.0287,
+    "Cognitive Flexibility": -0.0416,
+    "Fluid Intelligence": -0.0142,
+    "Theory of Mind": 0.0272,
+    "Social Communication": 0.1129,
+    "Visuospatial Processing": -0.0341,
+    "Executive Planning": -0.0611
+  },
+  "Auction: Dutch Priority": {
+    "Working Memory": -0.0241,
+    "Cognitive Flexibility": -0.0501,
+    "Fluid Intelligence": -0.0282,
+    "Theory of Mind": 0.0124,
+    "Social Communication": 0.0777,
+    "Visuospatial Processing": -0.0589,
+    "Executive Planning": -0.0046
+  },
+  "Auction: English": {
+    "Working Memory": 0.0397,
+    "Cognitive Flexibility": -0.0523,
+    "Fluid Intelligence": 0.0204,
+    "Theory of Mind": 0.0137,
+    "Social Communication": 0.116,
+    "Visuospatial Processing": -0.0393,
+    "Executive Planning": -0.0332
+  },
+  "Auction: Fixed Placement": {
+    "Working Memory": 0.1198,
+    "Cognitive Flexibility": 0.0857,
+    "Fluid Intelligence": 0.0591,
+    "Theory of Mind": 0.0624,
+    "Social Communication": 0.1254,
+    "Visuospatial Processing": 0.0499,
+    "Executive Planning": 0.2846
+  },
+  "Auction: Multiple Lot": {
+    "Working Memory": 0.0293,
+    "Cognitive Flexibility": -0.0359,
+    "Fluid Intelligence": -0.0239,
+    "Theory of Mind": 0.0138,
+    "Social Communication": 0.0996,
+    "Visuospatial Processing": -0.0428,
+    "Executive Planning": -0.0226
+  },
+  "Auction: Once Around": {
+    "Working Memory": 0.0261,
+    "Cognitive Flexibility": -0.0188,
+    "Fluid Intelligence": -0.0144,
+    "Theory of Mind": -0.0139,
+    "Social Communication": 0.1306,
+    "Visuospatial Processing": -0.0114,
+    "Executive Planning": -0.0046
+  },
+  "Auction: Sealed Bid": {
+    "Working Memory": 0.0611,
+    "Cognitive Flexibility": -0.0415,
+    "Fluid Intelligence": 0.0528,
+    "Theory of Mind": 0.046,
+    "Social Communication": 0.1394,
+    "Visuospatial Processing": -0.0498,
+    "Executive Planning": -0.004
+  },
+  "Auction: Turn Order Until Pass": {
+    "Working Memory": -0.0078,
+    "Cognitive Flexibility": -0.0425,
+    "Fluid Intelligence": -0.0237,
+    "Theory of Mind": 0.0302,
+    "Social Communication": 0.0649,
+    "Visuospatial Processing": -0.0305,
+    "Executive Planning": 0.0659
+  },
+  "Automatic Resource Growth": {
+    "Working Memory": -0.0038,
+    "Cognitive Flexibility": 0.0109,
+    "Fluid Intelligence": -0.0225,
+    "Theory of Mind": -0.0409,
+    "Social Communication": -0.0598,
+    "Visuospatial Processing": 0.0203,
+    "Executive Planning": 0.0688
+  },
+  "Betting and Bluffing": {
+    "Working Memory": 0.0534,
+    "Cognitive Flexibility": 0.0623,
+    "Fluid Intelligence": 0.0213,
+    "Theory of Mind": 0.1727,
+    "Social Communication": 0.0544,
+    "Visuospatial Processing": 0.0056,
+    "Executive Planning": 0.0833
+  },
+  "Bias": {
+    "Working Memory": -0.0052,
+    "Cognitive Flexibility": 0.0346,
+    "Fluid Intelligence": -0.0032,
+    "Theory of Mind": 0.093,
+    "Social Communication": -0.0313,
+    "Visuospatial Processing": 0.0129,
+    "Executive Planning": 0.0384
+  },
+  "Bids As Wagers": {
+    "Working Memory": -0.0056,
+    "Cognitive Flexibility": -0.0672,
+    "Fluid Intelligence": 0.0198,
+    "Theory of Mind": 0.0393,
+    "Social Communication": 0.0632,
+    "Visuospatial Processing": -0.0151,
+    "Executive Planning": -0.0036
+  },
+  "Bingo": {
+    "Working Memory": 0.0891,
+    "Cognitive Flexibility": 0.0838,
+    "Fluid Intelligence": 0.0725,
+    "Theory of Mind": 0.0676,
+    "Social Communication": 0.0294,
+    "Visuospatial Processing": 0.0286,
+    "Executive Planning": 0.0774
+  },
+  "Bribery": {
+    "Working Memory": -0.0315,
+    "Cognitive Flexibility": -0.0215,
+    "Fluid Intelligence": -0.0169,
+    "Theory of Mind": 0.0684,
+    "Social Communication": 0.0467,
+    "Visuospatial Processing": -0.0701,
+    "Executive Planning": 0.0218
+  },
+  "Campaign / Battle Card Driven": {
+    "Working Memory": 0.1018,
+    "Cognitive Flexibility": 0.1295,
+    "Fluid Intelligence": 0.0848,
+    "Theory of Mind": 0.0959,
+    "Social Communication": 0.084,
+    "Visuospatial Processing": 0.1253,
+    "Executive Planning": 0.0794
+  },
+  "Card Play Conflict Resolution": {
+    "Working Memory": 0.1105,
+    "Cognitive Flexibility": 0.1309,
+    "Fluid Intelligence": 0.0701,
+    "Theory of Mind": 0.1216,
+    "Social Communication": 0.1188,
+    "Visuospatial Processing": 0.0386,
+    "Executive Planning": 0.0667
+  },
+  "Catch the Leader": {
+    "Working Memory": -0.0254,
+    "Cognitive Flexibility": -0.0236,
+    "Fluid Intelligence": -0.0426,
+    "Theory of Mind": 0.0047,
+    "Social Communication": -0.0526,
+    "Visuospatial Processing": -0.0373,
+    "Executive Planning": 0.0516
+  },
+  "Chaining": {
+    "Working Memory": 0.0436,
+    "Cognitive Flexibility": 0.0858,
+    "Fluid Intelligence": -0.0105,
+    "Theory of Mind": 0.0602,
+    "Social Communication": 0.085,
+    "Visuospatial Processing": -0.0002,
+    "Executive Planning": 0.1253
+  },
+  "Chit-Pull System": {
+    "Working Memory": 0.0255,
+    "Cognitive Flexibility": 0.0896,
+    "Fluid Intelligence": 0.0165,
+    "Theory of Mind": 0.0495,
+    "Social Communication": 0.0138,
+    "Visuospatial Processing": 0.0203,
+    "Executive Planning": 0.0054
+  },
+  "Closed Drafting": {
+    "Working Memory": 0.1728,
+    "Cognitive Flexibility": 0.1293,
+    "Fluid Intelligence": 0.1441,
+    "Theory of Mind": 0.0918,
+    "Social Communication": 0.0834,
+    "Visuospatial Processing": 0.1542,
+    "Executive Planning": 0.3958
+  },
+  "Closed Economy Auction": {
+    "Working Memory": 0.0263,
+    "Cognitive Flexibility": -0.0928,
+    "Fluid Intelligence": -0.029,
+    "Theory of Mind": 0.0047,
+    "Social Communication": 0.0681,
+    "Visuospatial Processing": -0.0804,
+    "Executive Planning": -0.0546
+  },
+  "Command Cards": {
+    "Working Memory": 0.1521,
+    "Cognitive Flexibility": 0.1078,
+    "Fluid Intelligence": 0.103,
+    "Theory of Mind": 0.1142,
+    "Social Communication": 0.0974,
+    "Visuospatial Processing": 0.0724,
+    "Executive Planning": 0.1537
+  },
+  "Commodity Speculation": {
+    "Working Memory": -0.0774,
+    "Cognitive Flexibility": -0.0092,
+    "Fluid Intelligence": -0.0579,
+    "Theory of Mind": -0.0265,
+    "Social Communication": -0.0431,
+    "Visuospatial Processing": -0.0533,
+    "Executive Planning": -0.0078
+  },
+  "Communication Limits": {
+    "Working Memory": 0.0802,
+    "Cognitive Flexibility": 0.1385,
+    "Fluid Intelligence": 0.0628,
+    "Theory of Mind": 0.1141,
+    "Social Communication": 0.2541,
+    "Visuospatial Processing": 0.0064,
+    "Executive Planning": 0.1129
+  },
+  "Connections": {
+    "Working Memory": 0.0111,
+    "Cognitive Flexibility": 0.0166,
+    "Fluid Intelligence": 0.0507,
+    "Theory of Mind": 0.0353,
+    "Social Communication": 0.1013,
+    "Visuospatial Processing": 0.0345,
+    "Executive Planning": -0.005
+  },
+  "Constrained Bidding": {
+    "Working Memory": 0.0205,
+    "Cognitive Flexibility": 0.1241,
+    "Fluid Intelligence": 0.0619,
+    "Theory of Mind": 0.0414,
+    "Social Communication": 0.0671,
+    "Visuospatial Processing": -0.0299,
+    "Executive Planning": 0.0418
+  },
+  "Contracts": {
+    "Working Memory": 0.0982,
+    "Cognitive Flexibility": 0.0836,
+    "Fluid Intelligence": 0.0574,
+    "Theory of Mind": 0.0632,
+    "Social Communication": 0.118,
+    "Visuospatial Processing": 0.0204,
+    "Executive Planning": 0.1469
+  },
+  "Cooperative Game": {
+    "Working Memory": 0.1434,
+    "Cognitive Flexibility": 0.1088,
+    "Fluid Intelligence": 0.1045,
+    "Theory of Mind": 0.1219,
+    "Social Communication": 0.4415,
+    "Visuospatial Processing": 0.0766,
+    "Executive Planning": 0.0839
+  },
+  "Crayon Rail System": {
+    "Working Memory": 0.0966,
+    "Cognitive Flexibility": 0.0654,
+    "Fluid Intelligence": 0.044,
+    "Theory of Mind": 0.0262,
+    "Social Communication": 0.0164,
+    "Visuospatial Processing": 0.1058,
+    "Executive Planning": 0.0348
+  },
+  "Critical Hits and Failures": {
+    "Working Memory": 0.062,
+    "Cognitive Flexibility": 0.051,
+    "Fluid Intelligence": 0.0485,
+    "Theory of Mind": 0.0647,
+    "Social Communication": 0.0376,
+    "Visuospatial Processing": 0.0545,
+    "Executive Planning": 0.0869
+  },
+  "Cube Tower": {
+    "Working Memory": 0.0412,
+    "Cognitive Flexibility": 0.007,
+    "Fluid Intelligence": -0.0115,
+    "Theory of Mind": 0.0017,
+    "Social Communication": 0.0188,
+    "Visuospatial Processing": -0.0165,
+    "Executive Planning": 0.0332
+  },
+  "Deck Construction": {
+    "Working Memory": 0.0944,
+    "Cognitive Flexibility": 0.037,
+    "Fluid Intelligence": 0.0304,
+    "Theory of Mind": 0.0651,
+    "Social Communication": 0.0353,
+    "Visuospatial Processing": 0.007,
+    "Executive Planning": 0.082
+  },
+  "Deck, Bag, and Pool Building": {
+    "Working Memory": 0.0499,
+    "Cognitive Flexibility": 0.0239,
+    "Fluid Intelligence": 0.0167,
+    "Theory of Mind": -0.0084,
+    "Social Communication": -0.022,
+    "Visuospatial Processing": -0.0681,
+    "Executive Planning": 0.0595
+  },
+  "Deduction": {
+    "Working Memory": 0.0201,
+    "Cognitive Flexibility": 0.0279,
+    "Fluid Intelligence": -0.0091,
+    "Theory of Mind": 0.0668,
+    "Social Communication": -0.0092,
+    "Visuospatial Processing": -0.0322,
+    "Executive Planning": 0.0746
+  },
+  "Delayed Purchase": {
+    "Working Memory": -0.0386,
+    "Cognitive Flexibility": 0.0223,
+    "Fluid Intelligence": -0.0333,
+    "Theory of Mind": 0.0203,
+    "Social Communication": 0.0062,
+    "Visuospatial Processing": -0.0101,
+    "Executive Planning": 0.0709
+  },
+  "Dice Rolling": {
+    "Working Memory": 0.0953,
+    "Cognitive Flexibility": 0.1495,
+    "Fluid Intelligence": 0.1438,
+    "Theory of Mind": 0.1311,
+    "Social Communication": 0.085,
+    "Visuospatial Processing": 0.0727,
+    "Executive Planning": 0.1401
+  },
+  "Die Icon Resolution": {
+    "Working Memory": 0.0096,
+    "Cognitive Flexibility": -0.0189,
+    "Fluid Intelligence": 0.0194,
+    "Theory of Mind": 0.0135,
+    "Social Communication": -0.0151,
+    "Visuospatial Processing": 0.051,
+    "Executive Planning": -0.0099
+  },
+  "Different Dice Movement": {
+    "Working Memory": 0.1246,
+    "Cognitive Flexibility": 0.1505,
+    "Fluid Intelligence": 0.0845,
+    "Theory of Mind": 0.0488,
+    "Social Communication": 0.0188,
+    "Visuospatial Processing": 0.3801,
+    "Executive Planning": 0.1579
+  },
+  "Drawing": {
+    "Working Memory": 0.1136,
+    "Cognitive Flexibility": 0.0867,
+    "Fluid Intelligence": 0.0871,
+    "Theory of Mind": 0.0847,
+    "Social Communication": 0.0797,
+    "Visuospatial Processing": 0.2192,
+    "Executive Planning": 0.1056
+  },
+  "Elapsed Real Time Ending": {
+    "Working Memory": 0.2483,
+    "Cognitive Flexibility": 0.2079,
+    "Fluid Intelligence": 0.1797,
+    "Theory of Mind": 0.2226,
+    "Social Communication": 0.141,
+    "Visuospatial Processing": 0.2683,
+    "Executive Planning": 0.2176
+  },
+  "Enclosure": {
+    "Working Memory": -0.0007,
+    "Cognitive Flexibility": 0.0381,
+    "Fluid Intelligence": 0.0337,
+    "Theory of Mind": 0.0363,
+    "Social Communication": 0.0646,
+    "Visuospatial Processing": 0.0186,
+    "Executive Planning": 0.0194
+  },
+  "End Game Bonuses": {
+    "Working Memory": 0.0571,
+    "Cognitive Flexibility": 0.0036,
+    "Fluid Intelligence": 0.0307,
+    "Theory of Mind": 0.0109,
+    "Social Communication": 0.0356,
+    "Visuospatial Processing": -0.019,
+    "Executive Planning": 0.0427
+  },
+  "Events": {
+    "Working Memory": 0.0369,
+    "Cognitive Flexibility": 0.0041,
+    "Fluid Intelligence": 0.022,
+    "Theory of Mind": 0.0111,
+    "Social Communication": 0.0371,
+    "Visuospatial Processing": 0.0582,
+    "Executive Planning": 0.0738
+  },
+  "Finale Ending": {
+    "Working Memory": 0.0269,
+    "Cognitive Flexibility": -0.0278,
+    "Fluid Intelligence": 0.0389,
+    "Theory of Mind": 0.0113,
+    "Social Communication": 0.0018,
+    "Visuospatial Processing": -0.0258,
+    "Executive Planning": 0.1277
+  },
+  "Flicking": {
+    "Working Memory": 0.0741,
+    "Cognitive Flexibility": 0.1231,
+    "Fluid Intelligence": 0.0638,
+    "Theory of Mind": 0.1049,
+    "Social Communication": 0.0304,
+    "Visuospatial Processing": 0.2331,
+    "Executive Planning": 0.0087
+  },
+  "Follow": {
+    "Working Memory": 0.01,
+    "Cognitive Flexibility": 0.0245,
+    "Fluid Intelligence": 0.0279,
+    "Theory of Mind": -0.0091,
+    "Social Communication": 0.1285,
+    "Visuospatial Processing": 0.0949,
+    "Executive Planning": 0.1235
+  },
+  "Force Commitment": {
+    "Working Memory": 0.1117,
+    "Cognitive Flexibility": 0.1526,
+    "Fluid Intelligence": 0.0712,
+    "Theory of Mind": 0.1048,
+    "Social Communication": 0.1176,
+    "Visuospatial Processing": 0.0308,
+    "Executive Planning": 0.1112
+  },
+  "Grid Coverage": {
+    "Working Memory": 0.0576,
+    "Cognitive Flexibility": 0.0359,
+    "Fluid Intelligence": 0.0366,
+    "Theory of Mind": 0.0082,
+    "Social Communication": -0.033,
+    "Visuospatial Processing": 0.2374,
+    "Executive Planning": 0.1845
+  },
+  "Grid Movement": {
+    "Working Memory": 0.1077,
+    "Cognitive Flexibility": 0.1004,
+    "Fluid Intelligence": 0.0676,
+    "Theory of Mind": -0.0009,
+    "Social Communication": 0.0099,
+    "Visuospatial Processing": 0.4567,
+    "Executive Planning": 0.1668
+  },
+  "Hand Management": {
+    "Working Memory": 0.2214,
+    "Cognitive Flexibility": 0.1551,
+    "Fluid Intelligence": 0.0875,
+    "Theory of Mind": 0.1182,
+    "Social Communication": 0.1319,
+    "Visuospatial Processing": 0.1821,
+    "Executive Planning": 0.1569
+  },
+  "Hexagon Grid": {
+    "Working Memory": 0.0988,
+    "Cognitive Flexibility": 0.1052,
+    "Fluid Intelligence": 0.0518,
+    "Theory of Mind": -0.0143,
+    "Social Communication": -0.0148,
+    "Visuospatial Processing": 0.2792,
+    "Executive Planning": 0.1987
+  },
+  "Hidden Movement": {
+    "Working Memory": 0.1494,
+    "Cognitive Flexibility": 0.1836,
+    "Fluid Intelligence": 0.084,
+    "Theory of Mind": 0.2609,
+    "Social Communication": 0.0164,
+    "Visuospatial Processing": 0.4468,
+    "Executive Planning": 0.1805
+  },
+  "Hidden Roles": {
+    "Working Memory": 0.149,
+    "Cognitive Flexibility": 0.2045,
+    "Fluid Intelligence": 0.1552,
+    "Theory of Mind": 0.4899,
+    "Social Communication": 0.1651,
+    "Visuospatial Processing": 0.1703,
+    "Executive Planning": 0.1377
+  },
+  "Hidden Victory Points": {
+    "Working Memory": 0.1302,
+    "Cognitive Flexibility": 0.1491,
+    "Fluid Intelligence": 0.0997,
+    "Theory of Mind": 0.4002,
+    "Social Communication": 0.0554,
+    "Visuospatial Processing": 0.1368,
+    "Executive Planning": 0.1087
+  },
+  "Highest-Lowest Scoring": {
+    "Working Memory": 0.0605,
+    "Cognitive Flexibility": 0.0096,
+    "Fluid Intelligence": 0.1179,
+    "Theory of Mind": 0.1024,
+    "Social Communication": 0.0753,
+    "Visuospatial Processing": 0.0472,
+    "Executive Planning": 0.0533
+  },
+  "Hot Potato": {
+    "Working Memory": 0.0125,
+    "Cognitive Flexibility": -0.0178,
+    "Fluid Intelligence": -0.0405,
+    "Theory of Mind": -0.0544,
+    "Social Communication": -0.0452,
+    "Visuospatial Processing": -0.025,
+    "Executive Planning": -0.0063
+  },
+  "I Cut, You Choose": {
+    "Working Memory": 0.0086,
+    "Cognitive Flexibility": 0.0281,
+    "Fluid Intelligence": 0.0004,
+    "Theory of Mind": 0.0039,
+    "Social Communication": 0.0199,
+    "Visuospatial Processing": -0.008,
+    "Executive Planning": 0.1081
+  },
+  "Income": {
+    "Working Memory": 0.0768,
+    "Cognitive Flexibility": 0.022,
+    "Fluid Intelligence": 0.0552,
+    "Theory of Mind": 0.0448,
+    "Social Communication": 0.0751,
+    "Visuospatial Processing": 0.05,
+    "Executive Planning": 0.0004
+  },
+  "Increase Value of Unchosen Resources": {
+    "Working Memory": -0.0156,
+    "Cognitive Flexibility": 0.0337,
+    "Fluid Intelligence": -0.0174,
+    "Theory of Mind": -0.0589,
+    "Social Communication": -0.0534,
+    "Visuospatial Processing": -0.0462,
+    "Executive Planning": 0.0096
+  },
+  "Induction": {
+    "Working Memory": 0.0241,
+    "Cognitive Flexibility": 0.0169,
+    "Fluid Intelligence": 0.0584,
+    "Theory of Mind": 0.0542,
+    "Social Communication": 0.0631,
+    "Visuospatial Processing": -0.0138,
+    "Executive Planning": 0.0637
+  },
+  "Interrupts": {
+    "Working Memory": 0.0215,
+    "Cognitive Flexibility": 0.0224,
+    "Fluid Intelligence": -0.0369,
+    "Theory of Mind": 0.0085,
+    "Social Communication": 0.0029,
+    "Visuospatial Processing": 0.001,
+    "Executive Planning": 0.1057
+  },
+  "Investment": {
+    "Working Memory": -0.0121,
+    "Cognitive Flexibility": 0.0246,
+    "Fluid Intelligence": -0.0094,
+    "Theory of Mind": 0.0366,
+    "Social Communication": 0.0119,
+    "Visuospatial Processing": 0.0143,
+    "Executive Planning": 0.0389
+  },
+  "Kill Steal": {
+    "Working Memory": 0.0159,
+    "Cognitive Flexibility": -0.0938,
+    "Fluid Intelligence": -0.0831,
+    "Theory of Mind": -0.0287,
+    "Social Communication": -0.0426,
+    "Visuospatial Processing": -0.0288,
+    "Executive Planning": 0.0074
+  },
+  "King of the Hill": {
+    "Working Memory": 0.0643,
+    "Cognitive Flexibility": 0.0723,
+    "Fluid Intelligence": 0.0369,
+    "Theory of Mind": 0.0285,
+    "Social Communication": 0.0691,
+    "Visuospatial Processing": -0.0421,
+    "Executive Planning": 0.0549
+  },
+  "Ladder Climbing": {
+    "Working Memory": 0.1552,
+    "Cognitive Flexibility": 0.1701,
+    "Fluid Intelligence": 0.0492,
+    "Theory of Mind": 0.072,
+    "Social Communication": 0.0807,
+    "Visuospatial Processing": 0.0676,
+    "Executive Planning": 0.1462
+  },
+  "Layering": {
+    "Working Memory": 0.0092,
+    "Cognitive Flexibility": -0.0196,
+    "Fluid Intelligence": 0.0052,
+    "Theory of Mind": 0.0414,
+    "Social Communication": 0.0181,
+    "Visuospatial Processing": 0.0471,
+    "Executive Planning": 0.0293
+  },
+  "Legacy Game": {
+    "Working Memory": 0.1652,
+    "Cognitive Flexibility": 0.0521,
+    "Fluid Intelligence": 0.0733,
+    "Theory of Mind": 0.0331,
+    "Social Communication": 0.1279,
+    "Visuospatial Processing": 0.0438,
+    "Executive Planning": 0.0427
+  },
+  "Line Drawing": {
+    "Working Memory": 0.0638,
+    "Cognitive Flexibility": 0.0266,
+    "Fluid Intelligence": 0.0185,
+    "Theory of Mind": 0.0243,
+    "Social Communication": 0.0275,
+    "Visuospatial Processing": 0.1024,
+    "Executive Planning": 0.0695
+  },
+  "Line of Sight": {
+    "Working Memory": 0.053,
+    "Cognitive Flexibility": 0.0348,
+    "Fluid Intelligence": -0.023,
+    "Theory of Mind": 0.0501,
+    "Social Communication": 0.035,
+    "Visuospatial Processing": 0.1471,
+    "Executive Planning": 0.0283
+  },
+  "Loans": {
+    "Working Memory": 0.0343,
+    "Cognitive Flexibility": 0.014,
+    "Fluid Intelligence": 0.0693,
+    "Theory of Mind": 0.041,
+    "Social Communication": 0.0776,
+    "Visuospatial Processing": -0.0306,
+    "Executive Planning": 0.0297
+  },
+  "Lose a Turn": {
+    "Working Memory": -0.0166,
+    "Cognitive Flexibility": 0.0399,
+    "Fluid Intelligence": -0.0213,
+    "Theory of Mind": 0.0294,
+    "Social Communication": -0.0226,
+    "Visuospatial Processing": 0.0698,
+    "Executive Planning": -0.0094
+  },
+  "Mancala": {
+    "Working Memory": -0.0417,
+    "Cognitive Flexibility": -0.0269,
+    "Fluid Intelligence": -0.0614,
+    "Theory of Mind": -0.0817,
+    "Social Communication": -0.0782,
+    "Visuospatial Processing": -0.0773,
+    "Executive Planning": -0.0251
+  },
+  "Map Addition": {
+    "Working Memory": 0.0073,
+    "Cognitive Flexibility": 0.0386,
+    "Fluid Intelligence": -0.0176,
+    "Theory of Mind": -0.0174,
+    "Social Communication": -0.0163,
+    "Visuospatial Processing": 0.0251,
+    "Executive Planning": -0.0102
+  },
+  "Map Deformation": {
+    "Working Memory": -0.0243,
+    "Cognitive Flexibility": 0.0667,
+    "Fluid Intelligence": 0.0191,
+    "Theory of Mind": -0.0144,
+    "Social Communication": -0.0236,
+    "Visuospatial Processing": 0.0749,
+    "Executive Planning": -0.0194
+  },
+  "Map Reduction": {
+    "Working Memory": -0.0428,
+    "Cognitive Flexibility": -0.0029,
+    "Fluid Intelligence": -0.0346,
+    "Theory of Mind": -0.0257,
+    "Social Communication": -0.0404,
+    "Visuospatial Processing": 0.0215,
+    "Executive Planning": -0.006
+  },
+  "Market": {
+    "Working Memory": 0.0224,
+    "Cognitive Flexibility": 0.0055,
+    "Fluid Intelligence": 0.0385,
+    "Theory of Mind": 0.0373,
+    "Social Communication": 0.0944,
+    "Visuospatial Processing": -0.0118,
+    "Executive Planning": 0.0064
+  },
+  "Matching": {
+    "Working Memory": 0.0944,
+    "Cognitive Flexibility": -0.0121,
+    "Fluid Intelligence": 0.0784,
+    "Theory of Mind": 0.0666,
+    "Social Communication": 0.0958,
+    "Visuospatial Processing": 0.0967,
+    "Executive Planning": 0.0151
+  },
+  "Measurement Movement": {
+    "Working Memory": 0.155,
+    "Cognitive Flexibility": 0.1189,
+    "Fluid Intelligence": 0.0926,
+    "Theory of Mind": 0.0371,
+    "Social Communication": 0.0258,
+    "Visuospatial Processing": 0.4662,
+    "Executive Planning": 0.1668
+  },
+  "Melding and Splaying": {
+    "Working Memory": 0.0292,
+    "Cognitive Flexibility": 0.0781,
+    "Fluid Intelligence": 0.0017,
+    "Theory of Mind": 0.0327,
+    "Social Communication": 0.0448,
+    "Visuospatial Processing": 0.1177,
+    "Executive Planning": 0.0076
+  },
+  "Memory": {
+    "Working Memory": 0.4388,
+    "Cognitive Flexibility": 0.1728,
+    "Fluid Intelligence": 0.099,
+    "Theory of Mind": 0.1304,
+    "Social Communication": 0.0625,
+    "Visuospatial Processing": 0.1576,
+    "Executive Planning": 0.1976
+  },
+  "Minimap Resolution": {
+    "Working Memory": 0.0122,
+    "Cognitive Flexibility": 0.0009,
+    "Fluid Intelligence": 0.0155,
+    "Theory of Mind": 0.035,
+    "Social Communication": 0.0222,
+    "Visuospatial Processing": 0.0433,
+    "Executive Planning": 0.0035
+  },
+  "Modular Board": {
+    "Working Memory": 0.0,
+    "Cognitive Flexibility": 0.1997,
+    "Fluid Intelligence": 0.003,
+    "Theory of Mind": -0.0335,
+    "Social Communication": -0.0284,
+    "Visuospatial Processing": 0.0806,
+    "Executive Planning": 0.0126
+  },
+  "Move Through Deck": {
+    "Working Memory": 0.093,
+    "Cognitive Flexibility": 0.0975,
+    "Fluid Intelligence": 0.0158,
+    "Theory of Mind": 0.0751,
+    "Social Communication": 0.0292,
+    "Visuospatial Processing": 0.0947,
+    "Executive Planning": 0.089
+  },
+  "Movement Points": {
+    "Working Memory": 0.137,
+    "Cognitive Flexibility": 0.1141,
+    "Fluid Intelligence": 0.0863,
+    "Theory of Mind": 0.0316,
+    "Social Communication": 0.0331,
+    "Visuospatial Processing": 0.4702,
+    "Executive Planning": 0.1911
+  },
+  "Movement Template": {
+    "Working Memory": 0.1371,
+    "Cognitive Flexibility": 0.1375,
+    "Fluid Intelligence": 0.1107,
+    "Theory of Mind": 0.0253,
+    "Social Communication": 0.0391,
+    "Visuospatial Processing": 0.4861,
+    "Executive Planning": 0.2035
+  },
+  "Moving Multiple Units": {
+    "Working Memory": 0.0328,
+    "Cognitive Flexibility": 0.1256,
+    "Fluid Intelligence": -0.0108,
+    "Theory of Mind": -0.0427,
+    "Social Communication": -0.0311,
+    "Visuospatial Processing": 0.1019,
+    "Executive Planning": 0.0142
+  },
+  "Multi-Use Cards": {
+    "Working Memory": 0.1736,
+    "Cognitive Flexibility": 0.1403,
+    "Fluid Intelligence": 0.0638,
+    "Theory of Mind": 0.0894,
+    "Social Communication": 0.0613,
+    "Visuospatial Processing": 0.0817,
+    "Executive Planning": 0.0783
+  },
+  "Multiple Maps": {
+    "Working Memory": 0.0088,
+    "Cognitive Flexibility": 0.0849,
+    "Fluid Intelligence": 0.0147,
+    "Theory of Mind": 0.0041,
+    "Social Communication": -0.0182,
+    "Visuospatial Processing": 0.0561,
+    "Executive Planning": 0.0325
+  },
+  "Narrative Choice / Paragraph": {
+    "Working Memory": 0.1358,
+    "Cognitive Flexibility": 0.1448,
+    "Fluid Intelligence": 0.1272,
+    "Theory of Mind": 0.1325,
+    "Social Communication": 0.1541,
+    "Visuospatial Processing": 0.0899,
+    "Executive Planning": 0.2138
+  },
+  "Negotiation": {
+    "Working Memory": 0.1027,
+    "Cognitive Flexibility": 0.1661,
+    "Fluid Intelligence": 0.1244,
+    "Theory of Mind": 0.2984,
+    "Social Communication": 0.4071,
+    "Visuospatial Processing": 0.0601,
+    "Executive Planning": 0.1107
+  },
+  "Neighbor Scope": {
+    "Working Memory": -0.0502,
+    "Cognitive Flexibility": -0.026,
+    "Fluid Intelligence": -0.0458,
+    "Theory of Mind": -0.0009,
+    "Social Communication": 0.0427,
+    "Visuospatial Processing": 0.0139,
+    "Executive Planning": 0.006
+  },
+  "Network and Route Building": {
+    "Working Memory": 0.0135,
+    "Cognitive Flexibility": 0.0186,
+    "Fluid Intelligence": -0.016,
+    "Theory of Mind": 0.0189,
+    "Social Communication": 0.0736,
+    "Visuospatial Processing": 0.0136,
+    "Executive Planning": 0.0862
+  },
+  "Once-Per-Game Abilities": {
+    "Working Memory": 0.1402,
+    "Cognitive Flexibility": 0.2038,
+    "Fluid Intelligence": 0.1465,
+    "Theory of Mind": 0.1152,
+    "Social Communication": 0.1062,
+    "Visuospatial Processing": 0.1147,
+    "Executive Planning": 0.1179
+  },
+  "Open Drafting": {
+    "Working Memory": 0.159,
+    "Cognitive Flexibility": 0.1725,
+    "Fluid Intelligence": 0.1464,
+    "Theory of Mind": 0.0883,
+    "Social Communication": 0.0774,
+    "Visuospatial Processing": 0.1721,
+    "Executive Planning": 0.3576
+  },
+  "Order Counters": {
+    "Working Memory": 0.0012,
+    "Cognitive Flexibility": -0.0862,
+    "Fluid Intelligence": -0.0534,
+    "Theory of Mind": -0.131,
+    "Social Communication": -0.049,
+    "Visuospatial Processing": -0.0316,
+    "Executive Planning": 0.0114
+  },
+  "Ordering": {
+    "Working Memory": -0.0547,
+    "Cognitive Flexibility": -0.0216,
+    "Fluid Intelligence": -0.0292,
+    "Theory of Mind": -0.0542,
+    "Social Communication": 0.0227,
+    "Visuospatial Processing": -0.0099,
+    "Executive Planning": 0.0912
+  },
+  "Ownership": {
+    "Working Memory": -0.0035,
+    "Cognitive Flexibility": -0.0283,
+    "Fluid Intelligence": -0.017,
+    "Theory of Mind": -0.0095,
+    "Social Communication": 0.035,
+    "Visuospatial Processing": -0.0189,
+    "Executive Planning": -0.0171
+  },
+  "Paper-and-Pencil": {
+    "Working Memory": 0.1048,
+    "Cognitive Flexibility": 0.1144,
+    "Fluid Intelligence": 0.0601,
+    "Theory of Mind": 0.0683,
+    "Social Communication": 0.1046,
+    "Visuospatial Processing": 0.1072,
+    "Executive Planning": 0.0654
+  },
+  "Passed Action Token": {
+    "Working Memory": 0.0891,
+    "Cognitive Flexibility": 0.0207,
+    "Fluid Intelligence": 0.0264,
+    "Theory of Mind": 0.0377,
+    "Social Communication": 0.0537,
+    "Visuospatial Processing": 0.0414,
+    "Executive Planning": 0.0759
+  },
+  "Pattern Building": {
+    "Working Memory": 0.117,
+    "Cognitive Flexibility": 0.0809,
+    "Fluid Intelligence": 0.1132,
+    "Theory of Mind": 0.108,
+    "Social Communication": 0.0642,
+    "Visuospatial Processing": 0.1538,
+    "Executive Planning": 0.1133
+  },
+  "Pattern Movement": {
+    "Working Memory": 0.1506,
+    "Cognitive Flexibility": 0.1395,
+    "Fluid Intelligence": 0.1166,
+    "Theory of Mind": 0.0612,
+    "Social Communication": 0.0241,
+    "Visuospatial Processing": 0.514,
+    "Executive Planning": 0.2033
+  },
+  "Pattern Recognition": {
+    "Working Memory": 0.1558,
+    "Cognitive Flexibility": 0.1327,
+    "Fluid Intelligence": 0.3786,
+    "Theory of Mind": 0.1642,
+    "Social Communication": 0.0802,
+    "Visuospatial Processing": 0.2863,
+    "Executive Planning": 0.1364
+  },
+  "Physical Removal": {
+    "Working Memory": 0.0788,
+    "Cognitive Flexibility": 0.0481,
+    "Fluid Intelligence": 0.0919,
+    "Theory of Mind": 0.0646,
+    "Social Communication": 0.055,
+    "Visuospatial Processing": 0.1826,
+    "Executive Planning": 0.0515
+  },
+  "Pick-up and Deliver": {
+    "Working Memory": 0.0578,
+    "Cognitive Flexibility": 0.074,
+    "Fluid Intelligence": 0.0491,
+    "Theory of Mind": 0.0381,
+    "Social Communication": 0.0519,
+    "Visuospatial Processing": 0.0306,
+    "Executive Planning": 0.2123
+  },
+  "Pieces as Map": {
+    "Working Memory": 0.0719,
+    "Cognitive Flexibility": 0.0278,
+    "Fluid Intelligence": 0.0402,
+    "Theory of Mind": 0.0145,
+    "Social Communication": 0.0491,
+    "Visuospatial Processing": 0.1471,
+    "Executive Planning": 0.038
+  },
+  "Player Elimination": {
+    "Working Memory": 0.144,
+    "Cognitive Flexibility": 0.2087,
+    "Fluid Intelligence": 0.1046,
+    "Theory of Mind": 0.1552,
+    "Social Communication": 0.1722,
+    "Visuospatial Processing": 0.0411,
+    "Executive Planning": 0.1043
+  },
+  "Player Judge": {
+    "Working Memory": 0.1299,
+    "Cognitive Flexibility": 0.0652,
+    "Fluid Intelligence": 0.0935,
+    "Theory of Mind": 0.1059,
+    "Social Communication": 0.0916,
+    "Visuospatial Processing": 0.0531,
+    "Executive Planning": 0.0495
+  },
+  "Point to Point Movement": {
+    "Working Memory": 0.1645,
+    "Cognitive Flexibility": 0.1599,
+    "Fluid Intelligence": 0.1098,
+    "Theory of Mind": 0.0636,
+    "Social Communication": 0.0682,
+    "Visuospatial Processing": 0.4864,
+    "Executive Planning": 0.2285
+  },
+  "Predictive Bid": {
+    "Working Memory": 0.0506,
+    "Cognitive Flexibility": 0.0173,
+    "Fluid Intelligence": 0.1229,
+    "Theory of Mind": 0.1481,
+    "Social Communication": 0.143,
+    "Visuospatial Processing": 0.0271,
+    "Executive Planning": 0.1269
+  },
+  "Prisoner's Dilemma": {
+    "Working Memory": 0.0574,
+    "Cognitive Flexibility": 0.0587,
+    "Fluid Intelligence": 0.0185,
+    "Theory of Mind": 0.09,
+    "Social Communication": 0.0292,
+    "Visuospatial Processing": -0.0286,
+    "Executive Planning": 0.0611
+  },
+  "Programmed Movement": {
+    "Working Memory": 0.1523,
+    "Cognitive Flexibility": 0.1652,
+    "Fluid Intelligence": 0.1359,
+    "Theory of Mind": 0.0721,
+    "Social Communication": 0.0563,
+    "Visuospatial Processing": 0.5037,
+    "Executive Planning": 0.2371
+  },
+  "Push Your Luck": {
+    "Working Memory": 0.0612,
+    "Cognitive Flexibility": 0.1505,
+    "Fluid Intelligence": 0.0794,
+    "Theory of Mind": 0.1563,
+    "Social Communication": 0.0308,
+    "Visuospatial Processing": 0.1063,
+    "Executive Planning": 0.1427
+  },
+  "Questions and Answers": {
+    "Working Memory": 0.0984,
+    "Cognitive Flexibility": 0.0747,
+    "Fluid Intelligence": 0.1015,
+    "Theory of Mind": 0.0729,
+    "Social Communication": 0.1095,
+    "Visuospatial Processing": 0.0488,
+    "Executive Planning": 0.0392
+  },
+  "Race": {
+    "Working Memory": 0.0889,
+    "Cognitive Flexibility": 0.0519,
+    "Fluid Intelligence": 0.0913,
+    "Theory of Mind": 0.0526,
+    "Social Communication": 0.1134,
+    "Visuospatial Processing": 0.1253,
+    "Executive Planning": 0.0797
+  },
+  "Random Production": {
+    "Working Memory": -0.0133,
+    "Cognitive Flexibility": 0.0136,
+    "Fluid Intelligence": -0.016,
+    "Theory of Mind": 0.0148,
+    "Social Communication": -0.0143,
+    "Visuospatial Processing": -0.0523,
+    "Executive Planning": 0.0529
+  },
+  "Ratio / Combat Results Table": {
+    "Working Memory": 0.1069,
+    "Cognitive Flexibility": 0.1242,
+    "Fluid Intelligence": 0.1023,
+    "Theory of Mind": 0.087,
+    "Social Communication": 0.0918,
+    "Visuospatial Processing": 0.0171,
+    "Executive Planning": 0.0299
+  },
+  "Re-rolling and Locking": {
+    "Working Memory": 0.1184,
+    "Cognitive Flexibility": 0.1544,
+    "Fluid Intelligence": 0.0052,
+    "Theory of Mind": 0.0156,
+    "Social Communication": -0.0022,
+    "Visuospatial Processing": 0.0588,
+    "Executive Planning": 0.0993
+  },
+  "Real-Time": {
+    "Working Memory": 0.2387,
+    "Cognitive Flexibility": 0.1929,
+    "Fluid Intelligence": 0.1512,
+    "Theory of Mind": 0.2201,
+    "Social Communication": 0.1116,
+    "Visuospatial Processing": 0.2645,
+    "Executive Planning": 0.1978
+  },
+  "Relative Movement": {
+    "Working Memory": 0.1281,
+    "Cognitive Flexibility": 0.109,
+    "Fluid Intelligence": 0.075,
+    "Theory of Mind": 0.0616,
+    "Social Communication": 0.0067,
+    "Visuospatial Processing": 0.4681,
+    "Executive Planning": 0.1643
+  },
+  "Resource Queue": {
+    "Working Memory": 0.1485,
+    "Cognitive Flexibility": 0.1089,
+    "Fluid Intelligence": 0.0899,
+    "Theory of Mind": 0.0665,
+    "Social Communication": 0.0721,
+    "Visuospatial Processing": 0.1225,
+    "Executive Planning": 0.4596
+  },
+  "Resource to Move": {
+    "Working Memory": 0.0398,
+    "Cognitive Flexibility": 0.0848,
+    "Fluid Intelligence": -0.0045,
+    "Theory of Mind": -0.0418,
+    "Social Communication": -0.0222,
+    "Visuospatial Processing": 0.1253,
+    "Executive Planning": 0.0579
+  },
+  "Rock-Paper-Scissors": {
+    "Working Memory": 0.0157,
+    "Cognitive Flexibility": 0.0682,
+    "Fluid Intelligence": 0.0146,
+    "Theory of Mind": 0.042,
+    "Social Communication": 0.0131,
+    "Visuospatial Processing": 0.0113,
+    "Executive Planning": 0.0587
+  },
+  "Role Playing": {
+    "Working Memory": 0.1481,
+    "Cognitive Flexibility": 0.1089,
+    "Fluid Intelligence": 0.1082,
+    "Theory of Mind": 0.1433,
+    "Social Communication": 0.1368,
+    "Visuospatial Processing": 0.1612,
+    "Executive Planning": 0.0973
+  },
+  "Roles with Asymmetric Information": {
+    "Working Memory": 0.0863,
+    "Cognitive Flexibility": 0.1104,
+    "Fluid Intelligence": 0.1049,
+    "Theory of Mind": 0.1264,
+    "Social Communication": 0.1199,
+    "Visuospatial Processing": 0.1287,
+    "Executive Planning": 0.0713
+  },
+  "Roll / Spin and Move": {
+    "Working Memory": 0.0723,
+    "Cognitive Flexibility": 0.1038,
+    "Fluid Intelligence": -0.0129,
+    "Theory of Mind": 0.0282,
+    "Social Communication": -0.0026,
+    "Visuospatial Processing": 0.1275,
+    "Executive Planning": 0.0819
+  },
+  "Rondel": {
+    "Working Memory": -0.0009,
+    "Cognitive Flexibility": -0.0371,
+    "Fluid Intelligence": -0.0503,
+    "Theory of Mind": -0.0062,
+    "Social Communication": -0.0263,
+    "Visuospatial Processing": -0.0572,
+    "Executive Planning": 0.0126
+  },
+  "Scenario / Mission / Campaign Game": {
+    "Working Memory": 0.1628,
+    "Cognitive Flexibility": 0.1298,
+    "Fluid Intelligence": 0.1019,
+    "Theory of Mind": 0.1378,
+    "Social Communication": 0.1768,
+    "Visuospatial Processing": 0.0836,
+    "Executive Planning": 0.1652
+  },
+  "Score-and-Reset Game": {
+    "Working Memory": 0.1254,
+    "Cognitive Flexibility": 0.1006,
+    "Fluid Intelligence": 0.0758,
+    "Theory of Mind": 0.0385,
+    "Social Communication": 0.079,
+    "Visuospatial Processing": -0.0108,
+    "Executive Planning": 0.0399
+  },
+  "Secret Unit Deployment": {
+    "Working Memory": -0.0256,
+    "Cognitive Flexibility": -0.0662,
+    "Fluid Intelligence": -0.0252,
+    "Theory of Mind": -0.0309,
+    "Social Communication": -0.0197,
+    "Visuospatial Processing": -0.0573,
+    "Executive Planning": -0.0244
+  },
+  "Selection Order Bid": {
+    "Working Memory": -0.028,
+    "Cognitive Flexibility": -0.0208,
+    "Fluid Intelligence": 0.029,
+    "Theory of Mind": -0.0222,
+    "Social Communication": 0.0557,
+    "Visuospatial Processing": -0.0078,
+    "Executive Planning": 0.1428
+  },
+  "Semi-Cooperative Game": {
+    "Working Memory": 0.0408,
+    "Cognitive Flexibility": 0.0267,
+    "Fluid Intelligence": 0.005,
+    "Theory of Mind": 0.0177,
+    "Social Communication": 0.1466,
+    "Visuospatial Processing": -0.0123,
+    "Executive Planning": -0.0048
+  },
+  "Set Collection": {
+    "Working Memory": 0.175,
+    "Cognitive Flexibility": 0.0479,
+    "Fluid Intelligence": 0.0688,
+    "Theory of Mind": 0.1098,
+    "Social Communication": 0.0104,
+    "Visuospatial Processing": 0.1344,
+    "Executive Planning": 0.0777
+  },
+  "Simulation": {
+    "Working Memory": 0.0648,
+    "Cognitive Flexibility": 0.0491,
+    "Fluid Intelligence": 0.0283,
+    "Theory of Mind": 0.0906,
+    "Social Communication": 0.0302,
+    "Visuospatial Processing": 0.0424,
+    "Executive Planning": 0.0851
+  },
+  "Simultaneous Action Selection": {
+    "Working Memory": 0.1521,
+    "Cognitive Flexibility": 0.1685,
+    "Fluid Intelligence": 0.1163,
+    "Theory of Mind": 0.113,
+    "Social Communication": 0.0638,
+    "Visuospatial Processing": 0.2305,
+    "Executive Planning": 0.3251
+  },
+  "Singing": {
+    "Working Memory": 0.1456,
+    "Cognitive Flexibility": 0.08,
+    "Fluid Intelligence": 0.0699,
+    "Theory of Mind": 0.1111,
+    "Social Communication": 0.127,
+    "Visuospatial Processing": 0.1526,
+    "Executive Planning": 0.0849
+  },
+  "Single Loser Game": {
+    "Working Memory": 0.0401,
+    "Cognitive Flexibility": -0.0111,
+    "Fluid Intelligence": -0.0182,
+    "Theory of Mind": 0.0058,
+    "Social Communication": 0.0679,
+    "Visuospatial Processing": -0.0581,
+    "Executive Planning": -0.0295
+  },
+  "Slide / Push": {
+    "Working Memory": 0.1271,
+    "Cognitive Flexibility": 0.1546,
+    "Fluid Intelligence": 0.0511,
+    "Theory of Mind": 0.0215,
+    "Social Communication": 0.0891,
+    "Visuospatial Processing": 0.1732,
+    "Executive Planning": 0.1487
+  },
+  "Solo / Solitaire Game": {
+    "Working Memory": 0.1656,
+    "Cognitive Flexibility": 0.1666,
+    "Fluid Intelligence": 0.0805,
+    "Theory of Mind": 0.1263,
+    "Social Communication": 0.125,
+    "Visuospatial Processing": 0.0807,
+    "Executive Planning": 0.109
+  },
+  "Speed Matching": {
+    "Working Memory": 0.0548,
+    "Cognitive Flexibility": 0.0189,
+    "Fluid Intelligence": 0.0591,
+    "Theory of Mind": 0.0339,
+    "Social Communication": 0.0382,
+    "Visuospatial Processing": 0.1502,
+    "Executive Planning": 0.0056
+  },
+  "Spelling": {
+    "Working Memory": 0.091,
+    "Cognitive Flexibility": 0.1133,
+    "Fluid Intelligence": 0.1534,
+    "Theory of Mind": 0.0944,
+    "Social Communication": 0.1094,
+    "Visuospatial Processing": 0.1609,
+    "Executive Planning": 0.1058
+  },
+  "Square Grid": {
+    "Working Memory": 0.0875,
+    "Cognitive Flexibility": 0.0856,
+    "Fluid Intelligence": 0.0666,
+    "Theory of Mind": 0.0044,
+    "Social Communication": 0.0094,
+    "Visuospatial Processing": 0.332,
+    "Executive Planning": 0.1656
+  },
+  "Stacking and Balancing": {
+    "Working Memory": 0.0561,
+    "Cognitive Flexibility": 0.0844,
+    "Fluid Intelligence": 0.0315,
+    "Theory of Mind": 0.0218,
+    "Social Communication": 0.0511,
+    "Visuospatial Processing": 0.0466,
+    "Executive Planning": 0.0967
+  },
+  "Stat Check Resolution": {
+    "Working Memory": 0.1549,
+    "Cognitive Flexibility": 0.0867,
+    "Fluid Intelligence": 0.1456,
+    "Theory of Mind": 0.1643,
+    "Social Communication": 0.0851,
+    "Visuospatial Processing": 0.1094,
+    "Executive Planning": 0.0895
+  },
+  "Static Capture": {
+    "Working Memory": 0.0851,
+    "Cognitive Flexibility": 0.0426,
+    "Fluid Intelligence": 0.0349,
+    "Theory of Mind": 0.0266,
+    "Social Communication": 0.0103,
+    "Visuospatial Processing": 0.0793,
+    "Executive Planning": -0.017
+  },
+  "Stock Holding": {
+    "Working Memory": 0.0093,
+    "Cognitive Flexibility": -0.0118,
+    "Fluid Intelligence": -0.0707,
+    "Theory of Mind": -0.0848,
+    "Social Communication": -0.033,
+    "Visuospatial Processing": -0.0046,
+    "Executive Planning": 0.0032
+  },
+  "Storytelling": {
+    "Working Memory": 0.1819,
+    "Cognitive Flexibility": 0.1592,
+    "Fluid Intelligence": 0.2061,
+    "Theory of Mind": 0.2102,
+    "Social Communication": 0.2646,
+    "Visuospatial Processing": 0.1722,
+    "Executive Planning": 0.1459
+  },
+  "Sudden Death Ending": {
+    "Working Memory": 0.1771,
+    "Cognitive Flexibility": 0.1298,
+    "Fluid Intelligence": 0.1369,
+    "Theory of Mind": 0.1721,
+    "Social Communication": 0.1237,
+    "Visuospatial Processing": 0.0712,
+    "Executive Planning": 0.2164
+  },
+  "Tags": {
+    "Working Memory": 0.0722,
+    "Cognitive Flexibility": 0.0422,
+    "Fluid Intelligence": 0.068,
+    "Theory of Mind": 0.063,
+    "Social Communication": 0.0925,
+    "Visuospatial Processing": 0.0483,
+    "Executive Planning": 0.0641
+  },
+  "Take That": {
+    "Working Memory": 0.1173,
+    "Cognitive Flexibility": 0.2162,
+    "Fluid Intelligence": 0.0787,
+    "Theory of Mind": 0.1311,
+    "Social Communication": 0.1626,
+    "Visuospatial Processing": 0.0225,
+    "Executive Planning": 0.1227
+  },
+  "Targeted Clues": {
+    "Working Memory": 0.1169,
+    "Cognitive Flexibility": 0.086,
+    "Fluid Intelligence": 0.1027,
+    "Theory of Mind": 0.1316,
+    "Social Communication": 0.076,
+    "Visuospatial Processing": 0.1087,
+    "Executive Planning": 0.1171
+  },
+  "Team-Based Game": {
+    "Working Memory": 0.1545,
+    "Cognitive Flexibility": 0.0891,
+    "Fluid Intelligence": 0.0934,
+    "Theory of Mind": 0.0953,
+    "Social Communication": 0.2296,
+    "Visuospatial Processing": 0.0476,
+    "Executive Planning": 0.106
+  },
+  "Tech Trees / Tech Tracks": {
+    "Working Memory": 0.0757,
+    "Cognitive Flexibility": 0.057,
+    "Fluid Intelligence": -0.0062,
+    "Theory of Mind": -0.0187,
+    "Social Communication": 0.0448,
+    "Visuospatial Processing": 0.0733,
+    "Executive Planning": 0.0526
+  },
+  "Three Dimensional Movement": {
+    "Working Memory": 0.1113,
+    "Cognitive Flexibility": 0.1337,
+    "Fluid Intelligence": 0.0874,
+    "Theory of Mind": 0.0292,
+    "Social Communication": 0.0042,
+    "Visuospatial Processing": 0.4563,
+    "Executive Planning": 0.1777
+  },
+  "Tile Placement": {
+    "Working Memory": 0.164,
+    "Cognitive Flexibility": 0.151,
+    "Fluid Intelligence": 0.1277,
+    "Theory of Mind": 0.0724,
+    "Social Communication": 0.0524,
+    "Visuospatial Processing": 0.3495,
+    "Executive Planning": 0.3011
+  },
+  "Track Movement": {
+    "Working Memory": 0.1815,
+    "Cognitive Flexibility": 0.124,
+    "Fluid Intelligence": 0.1027,
+    "Theory of Mind": 0.0351,
+    "Social Communication": 0.0281,
+    "Visuospatial Processing": 0.515,
+    "Executive Planning": 0.2128
+  },
+  "Trading": {
+    "Working Memory": 0.0633,
+    "Cognitive Flexibility": 0.1041,
+    "Fluid Intelligence": 0.0417,
+    "Theory of Mind": 0.0968,
+    "Social Communication": 0.359,
+    "Visuospatial Processing": 0.0513,
+    "Executive Planning": 0.0373
+  },
+  "Traitor Game": {
+    "Working Memory": 0.0516,
+    "Cognitive Flexibility": -0.0194,
+    "Fluid Intelligence": -0.0393,
+    "Theory of Mind": 0.0552,
+    "Social Communication": 0.0612,
+    "Visuospatial Processing": -0.064,
+    "Executive Planning": -0.0243
+  },
+  "Trick-taking": {
+    "Working Memory": 0.0534,
+    "Cognitive Flexibility": 0.1128,
+    "Fluid Intelligence": 0.0339,
+    "Theory of Mind": 0.1262,
+    "Social Communication": -0.0241,
+    "Visuospatial Processing": 0.0807,
+    "Executive Planning": 0.0805
+  },
+  "Tug of War": {
+    "Working Memory": 0.1897,
+    "Cognitive Flexibility": 0.2384,
+    "Fluid Intelligence": 0.0863,
+    "Theory of Mind": 0.1123,
+    "Social Communication": 0.1803,
+    "Visuospatial Processing": 0.0459,
+    "Executive Planning": 0.1477
+  },
+  "Turn Order: Auction": {
+    "Working Memory": -0.0286,
+    "Cognitive Flexibility": -0.0704,
+    "Fluid Intelligence": -0.0405,
+    "Theory of Mind": -0.0014,
+    "Social Communication": 0.0828,
+    "Visuospatial Processing": -0.0388,
+    "Executive Planning": 0.0125
+  },
+  "Turn Order: Claim Action": {
+    "Working Memory": -0.0046,
+    "Cognitive Flexibility": 0.0244,
+    "Fluid Intelligence": -0.013,
+    "Theory of Mind": 0.0373,
+    "Social Communication": 0.0238,
+    "Visuospatial Processing": -0.0265,
+    "Executive Planning": 0.1297
+  },
+  "Turn Order: Pass Order": {
+    "Working Memory": -0.036,
+    "Cognitive Flexibility": -0.0118,
+    "Fluid Intelligence": -0.0317,
+    "Theory of Mind": -0.0336,
+    "Social Communication": -0.0105,
+    "Visuospatial Processing": -0.0001,
+    "Executive Planning": 0.0828
+  },
+  "Turn Order: Progressive": {
+    "Working Memory": 0.0037,
+    "Cognitive Flexibility": 0.1259,
+    "Fluid Intelligence": 0.0151,
+    "Theory of Mind": -0.0202,
+    "Social Communication": 0.0522,
+    "Visuospatial Processing": 0.1124,
+    "Executive Planning": 0.1126
+  },
+  "Turn Order: Random": {
+    "Working Memory": -0.0326,
+    "Cognitive Flexibility": 0.0515,
+    "Fluid Intelligence": 0.0311,
+    "Theory of Mind": 0.0325,
+    "Social Communication": 0.009,
+    "Visuospatial Processing": 0.0201,
+    "Executive Planning": 0.0734
+  },
+  "Turn Order: Role Order": {
+    "Working Memory": 0.0055,
+    "Cognitive Flexibility": 0.0677,
+    "Fluid Intelligence": 0.0276,
+    "Theory of Mind": 0.0468,
+    "Social Communication": 0.0588,
+    "Visuospatial Processing": 0.0528,
+    "Executive Planning": 0.1197
+  },
+  "Turn Order: Stat-Based": {
+    "Working Memory": 0.0268,
+    "Cognitive Flexibility": 0.05,
+    "Fluid Intelligence": -0.0051,
+    "Theory of Mind": 0.0114,
+    "Social Communication": 0.002,
+    "Visuospatial Processing": 0.0314,
+    "Executive Planning": 0.0991
+  },
+  "Turn Order: Time Track": {
+    "Working Memory": 0.0647,
+    "Cognitive Flexibility": 0.0103,
+    "Fluid Intelligence": -0.0358,
+    "Theory of Mind": -0.0468,
+    "Social Communication": -0.0187,
+    "Visuospatial Processing": 0.0731,
+    "Executive Planning": 0.0826
+  },
+  "Variable Phase Order": {
+    "Working Memory": 0.2205,
+    "Cognitive Flexibility": 0.4228,
+    "Fluid Intelligence": 0.1457,
+    "Theory of Mind": 0.2086,
+    "Social Communication": 0.103,
+    "Visuospatial Processing": 0.2481,
+    "Executive Planning": 0.2281
+  },
+  "Variable Player Powers": {
+    "Working Memory": 0.1509,
+    "Cognitive Flexibility": 0.31,
+    "Fluid Intelligence": 0.1674,
+    "Theory of Mind": 0.1303,
+    "Social Communication": 0.1152,
+    "Visuospatial Processing": 0.127,
+    "Executive Planning": 0.0583
+  },
+  "Variable Set-up": {
+    "Working Memory": 0.0193,
+    "Cognitive Flexibility": 0.0768,
+    "Fluid Intelligence": 0.0755,
+    "Theory of Mind": 0.0309,
+    "Social Communication": 0.0275,
+    "Visuospatial Processing": -0.0056,
+    "Executive Planning": 0.0628
+  },
+  "Victory Points as a Resource": {
+    "Working Memory": 0.0904,
+    "Cognitive Flexibility": 0.0117,
+    "Fluid Intelligence": 0.0285,
+    "Theory of Mind": 0.0341,
+    "Social Communication": 0.0666,
+    "Visuospatial Processing": 0.0653,
+    "Executive Planning": 0.0701
+  },
+  "Voting": {
+    "Working Memory": 0.0564,
+    "Cognitive Flexibility": 0.0226,
+    "Fluid Intelligence": 0.0582,
+    "Theory of Mind": 0.0503,
+    "Social Communication": 0.0955,
+    "Visuospatial Processing": 0.0584,
+    "Executive Planning": 0.0637
+  },
+  "Worker Placement": {
+    "Working Memory": 0.2306,
+    "Cognitive Flexibility": 0.1713,
+    "Fluid Intelligence": 0.1205,
+    "Theory of Mind": 0.0756,
+    "Social Communication": 0.066,
+    "Visuospatial Processing": 0.1643,
+    "Executive Planning": 0.4981
+  },
+  "Worker Placement with Dice Workers": {
+    "Working Memory": 0.127,
+    "Cognitive Flexibility": 0.0952,
+    "Fluid Intelligence": 0.0428,
+    "Theory of Mind": 0.0166,
+    "Social Communication": 0.0202,
+    "Visuospatial Processing": 0.0763,
+    "Executive Planning": 0.3065
+  },
+  "Worker Placement, Different Worker Types": {
+    "Working Memory": 0.1929,
+    "Cognitive Flexibility": 0.1477,
+    "Fluid Intelligence": 0.0937,
+    "Theory of Mind": 0.0425,
+    "Social Communication": 0.0387,
+    "Visuospatial Processing": 0.1347,
+    "Executive Planning": 0.385
+  },
+  "Zone of Control": {
+    "Working Memory": 0.0644,
+    "Cognitive Flexibility": 0.0386,
+    "Fluid Intelligence": 0.0173,
+    "Theory of Mind": 0.0357,
+    "Social Communication": -0.0085,
+    "Visuospatial Processing": 0.0527,
+    "Executive Planning": 0.0488
+  }
+}

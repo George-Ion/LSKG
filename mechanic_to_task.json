@@ -1,0 +1,272 @@
+{
+  "Acting": [],
+  "Action / Event": [],
+  "Action Drafting": [
+    "Executive Planning"
+  ],
+  "Action Points": [],
+  "Action Queue": [
+    "Executive Planning"
+  ],
+  "Action Retrieval": [],
+  "Action Timer": [],
+  "Advantage Token": [],
+  "Alliances": [],
+  "Area Majority / Influence": [],
+  "Area Movement": [
+    "Visuospatial Processing"
+  ],
+  "Area-Impulse": [],
+  "Auction / Bidding": [
+    "Social Communication"
+  ],
+  "Auction Compensation": [],
+  "Auction: Dutch": [],
+  "Auction: Dutch Priority": [],
+  "Auction: English": [],
+  "Auction: Fixed Placement": [
+    "Executive Planning"
+  ],
+  "Auction: Multiple Lot": [],
+  "Auction: Once Around": [],
+  "Auction: Sealed Bid": [],
+  "Auction: Turn Order Until Pass": [],
+  "Automatic Resource Growth": [],
+  "Betting and Bluffing": [],
+  "Bias": [],
+  "Bids As Wagers": [],
+  "Bingo": [],
+  "Bribery": [],
+  "Campaign / Battle Card Driven": [],
+  "Card Play Conflict Resolution": [],
+  "Catch the Leader": [],
+  "Chaining": [],
+  "Chit-Pull System": [],
+  "Closed Drafting": [
+    "Executive Planning"
+  ],
+  "Closed Economy Auction": [],
+  "Command Cards": [],
+  "Commodity Speculation": [],
+  "Communication Limits": [
+    "Social Communication"
+  ],
+  "Connections": [],
+  "Constrained Bidding": [],
+  "Contracts": [],
+  "Cooperative Game": [
+    "Social Communication"
+  ],
+  "Crayon Rail System": [],
+  "Critical Hits and Failures": [],
+  "Cube Tower": [],
+  "Deck Construction": [],
+  "Deck, Bag, and Pool Building": [],
+  "Deduction": [],
+  "Delayed Purchase": [],
+  "Dice Rolling": [],
+  "Die Icon Resolution": [],
+  "Different Dice Movement": [
+    "Visuospatial Processing"
+  ],
+  "Drawing": [],
+  "Elapsed Real Time Ending": [
+    "Visuospatial Processing"
+  ],
+  "Enclosure": [],
+  "End Game Bonuses": [],
+  "Events": [],
+  "Finale Ending": [],
+  "Flicking": [],
+  "Follow": [],
+  "Force Commitment": [],
+  "Grid Coverage": [],
+  "Grid Movement": [
+    "Visuospatial Processing"
+  ],
+  "Hand Management": [],
+  "Hexagon Grid": [
+    "Visuospatial Processing"
+  ],
+  "Hidden Movement": [
+    "Visuospatial Processing"
+  ],
+  "Hidden Roles": [
+    "Theory of Mind"
+  ],
+  "Hidden Victory Points": [
+    "Theory of Mind"
+  ],
+  "Highest-Lowest Scoring": [],
+  "Hot Potato": [],
+  "I Cut, You Choose": [],
+  "Income": [],
+  "Increase Value of Unchosen Resources": [],
+  "Induction": [],
+  "Interrupts": [],
+  "Investment": [],
+  "Kill Steal": [],
+  "King of the Hill": [],
+  "Ladder Climbing": [],
+  "Layering": [],
+  "Legacy Game": [],
+  "Line Drawing": [],
+  "Line of Sight": [],
+  "Loans": [],
+  "Lose a Turn": [],
+  "Mancala": [],
+  "Map Addition": [],
+  "Map Deformation": [],
+  "Map Reduction": [],
+  "Market": [],
+  "Matching": [],
+  "Measurement Movement": [
+    "Visuospatial Processing"
+  ],
+  "Melding and Splaying": [],
+  "Memory": [
+    "Working Memory"
+  ],
+  "Minimap Resolution": [],
+  "Modular Board": [],
+  "Move Through Deck": [],
+  "Movement Points": [
+    "Visuospatial Processing"
+  ],
+  "Movement Template": [
+    "Visuospatial Processing"
+  ],
+  "Moving Multiple Units": [],
+  "Multi-Use Cards": [],
+  "Multiple Maps": [],
+  "Narrative Choice / Paragraph": [],
+  "Negotiation": [
+    "Social Communication"
+  ],
+  "Neighbor Scope": [],
+  "Network and Route Building": [],
+  "Once-Per-Game Abilities": [],
+  "Open Drafting": [
+    "Executive Planning"
+  ],
+  "Order Counters": [],
+  "Ordering": [],
+  "Ownership": [],
+  "Paper-and-Pencil": [],
+  "Passed Action Token": [],
+  "Pattern Building": [],
+  "Pattern Movement": [
+    "Visuospatial Processing"
+  ],
+  "Pattern Recognition": [
+    "Fluid Intelligence"
+  ],
+  "Physical Removal": [],
+  "Pick-up and Deliver": [],
+  "Pieces as Map": [],
+  "Player Elimination": [],
+  "Player Judge": [],
+  "Point to Point Movement": [
+    "Visuospatial Processing"
+  ],
+  "Predictive Bid": [],
+  "Prisoner's Dilemma": [],
+  "Programmed Movement": [
+    "Visuospatial Processing"
+  ],
+  "Push Your Luck": [],
+  "Questions and Answers": [],
+  "Race": [],
+  "Random Production": [],
+  "Ratio / Combat Results Table": [],
+  "Re-rolling and Locking": [],
+  "Real-Time": [
+    "Visuospatial Processing"
+  ],
+  "Relative Movement": [
+    "Visuospatial Processing"
+  ],
+  "Resource Queue": [
+    "Executive Planning"
+  ],
+  "Resource to Move": [],
+  "Rock-Paper-Scissors": [],
+  "Role Playing": [],
+  "Roles with Asymmetric Information": [],
+  "Roll / Spin and Move": [],
+  "Rondel": [],
+  "Scenario / Mission / Campaign Game": [],
+  "Score-and-Reset Game": [],
+  "Secret Unit Deployment": [],
+  "Selection Order Bid": [],
+  "Semi-Cooperative Game": [],
+  "Set Collection": [],
+  "Simulation": [],
+  "Simultaneous Action Selection": [
+    "Executive Planning"
+  ],
+  "Singing": [],
+  "Single Loser Game": [],
+  "Slide / Push": [],
+  "Solo / Solitaire Game": [],
+  "Speed Matching": [],
+  "Spelling": [],
+  "Square Grid": [
+    "Visuospatial Processing"
+  ],
+  "Stacking and Balancing": [],
+  "Stat Check Resolution": [],
+  "Static Capture": [],
+  "Stock Holding": [],
+  "Storytelling": [
+    "Social Communication"
+  ],
+  "Sudden Death Ending": [],
+  "Tags": [],
+  "Take That": [],
+  "Targeted Clues": [],
+  "Team-Based Game": [],
+  "Tech Trees / Tech Tracks": [],
+  "Three Dimensional Movement": [
+    "Visuospatial Processing"
+  ],
+  "Tile Placement": [
+    "Visuospatial Processing"
+  ],
+  "Track Movement": [
+    "Visuospatial Processing"
+  ],
+  "Trading": [
+    "Social Communication"
+  ],
+  "Traitor Game": [],
+  "Trick-taking": [],
+  "Tug of War": [],
+  "Turn Order: Auction": [],
+  "Turn Order: Claim Action": [],
+  "Turn Order: Pass Order": [],
+  "Turn Order: Progressive": [],
+  "Turn Order: Random": [],
+  "Turn Order: Role Order": [],
+  "Turn Order: Stat-Based": [],
+  "Turn Order: Time Track": [],
+  "Variable Phase Order": [
+    "Cognitive Flexibility"
+  ],
+  "Variable Player Powers": [
+    "Cognitive Flexibility"
+  ],
+  "Variable Set-up": [],
+  "Victory Points as a Resource": [],
+  "Voting": [],
+  "Worker Placement": [
+    "Executive Planning"
+  ],
+  "Worker Placement with Dice Workers": [
+    "Executive Planning"
+  ],
+  "Worker Placement, Different Worker Types": [
+    "Executive Planning"
+  ],
+  "Zone of Control": []
+}

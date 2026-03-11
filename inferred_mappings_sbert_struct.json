@@ -1,0 +1,471 @@
+[
+  {
+    "mechanic": "Grid Coverage",
+    "task": "Visuospatial Processing",
+    "blended_score": 0.4263,
+    "sbert_score": 0.2374,
+    "rdf2vec_task_cosine": 0.7343
+  },
+  {
+    "mechanic": "Scenario Mission Campaign Game",
+    "task": "Social Communication",
+    "blended_score": 0.3953,
+    "sbert_score": 0.1768,
+    "rdf2vec_task_cosine": 0.8103
+  },
+  {
+    "mechanic": "Tug Of War",
+    "task": "Working Memory",
+    "blended_score": 0.3947,
+    "sbert_score": 0.1897,
+    "rdf2vec_task_cosine": 0.7459
+  },
+  {
+    "mechanic": "Sudden Death Ending",
+    "task": "Theory of Mind",
+    "blended_score": 0.3936,
+    "sbert_score": 0.1721,
+    "rdf2vec_task_cosine": 0.8209
+  },
+  {
+    "mechanic": "Betting And Bluffing",
+    "task": "Theory of Mind",
+    "blended_score": 0.3849,
+    "sbert_score": 0.1727,
+    "rdf2vec_task_cosine": 0.7602
+  },
+  {
+    "mechanic": "Narrative Choice Paragraph",
+    "task": "Social Communication",
+    "blended_score": 0.3829,
+    "sbert_score": 0.1541,
+    "rdf2vec_task_cosine": 0.8332
+  },
+  {
+    "mechanic": "Auction Sealed Bid",
+    "task": "Social Communication",
+    "blended_score": 0.3788,
+    "sbert_score": 0.1394,
+    "rdf2vec_task_cosine": 0.8747
+  },
+  {
+    "mechanic": "Team Based Game",
+    "task": "Working Memory",
+    "blended_score": 0.3751,
+    "sbert_score": 0.1545,
+    "rdf2vec_task_cosine": 0.7794
+  },
+  {
+    "mechanic": "Singing",
+    "task": "Working Memory",
+    "blended_score": 0.3731,
+    "sbert_score": 0.1456,
+    "rdf2vec_task_cosine": 0.8082
+  },
+  {
+    "mechanic": "Legacy Game",
+    "task": "Social Communication",
+    "blended_score": 0.3718,
+    "sbert_score": 0.1279,
+    "rdf2vec_task_cosine": 0.8818
+  },
+  {
+    "mechanic": "Push Your Luck",
+    "task": "Theory of Mind",
+    "blended_score": 0.371,
+    "sbert_score": 0.1563,
+    "rdf2vec_task_cosine": 0.7437
+  },
+  {
+    "mechanic": "Player Elimination",
+    "task": "Theory of Mind",
+    "blended_score": 0.3678,
+    "sbert_score": 0.1552,
+    "rdf2vec_task_cosine": 0.7276
+  },
+  {
+    "mechanic": "Command Cards",
+    "task": "Working Memory",
+    "blended_score": 0.3647,
+    "sbert_score": 0.1521,
+    "rdf2vec_task_cosine": 0.7215
+  },
+  {
+    "mechanic": "Role Playing",
+    "task": "Working Memory",
+    "blended_score": 0.3638,
+    "sbert_score": 0.1481,
+    "rdf2vec_task_cosine": 0.7344
+  },
+  {
+    "mechanic": "Player Elimination",
+    "task": "Working Memory",
+    "blended_score": 0.3624,
+    "sbert_score": 0.144,
+    "rdf2vec_task_cosine": 0.7437
+  },
+  {
+    "mechanic": "Predictive Bid",
+    "task": "Theory of Mind",
+    "blended_score": 0.3594,
+    "sbert_score": 0.1481,
+    "rdf2vec_task_cosine": 0.7047
+  },
+  {
+    "mechanic": "Dice Rolling",
+    "task": "Theory of Mind",
+    "blended_score": 0.3586,
+    "sbert_score": 0.1311,
+    "rdf2vec_task_cosine": 0.7789
+  },
+  {
+    "mechanic": "Auction English",
+    "task": "Social Communication",
+    "blended_score": 0.3574,
+    "sbert_score": 0.116,
+    "rdf2vec_task_cosine": 0.8413
+  },
+  {
+    "mechanic": "Auction Once Around",
+    "task": "Social Communication",
+    "blended_score": 0.356,
+    "sbert_score": 0.1306,
+    "rdf2vec_task_cosine": 0.7639
+  },
+  {
+    "mechanic": "Roles With Asymmetric Information",
+    "task": "Theory of Mind",
+    "blended_score": 0.3554,
+    "sbert_score": 0.1264,
+    "rdf2vec_task_cosine": 0.7791
+  },
+  {
+    "mechanic": "Role Playing",
+    "task": "Social Communication",
+    "blended_score": 0.3551,
+    "sbert_score": 0.1368,
+    "rdf2vec_task_cosine": 0.7289
+  },
+  {
+    "mechanic": "Player Judge",
+    "task": "Working Memory",
+    "blended_score": 0.3551,
+    "sbert_score": 0.1299,
+    "rdf2vec_task_cosine": 0.761
+  },
+  {
+    "mechanic": "Targeted Clues",
+    "task": "Working Memory",
+    "blended_score": 0.351,
+    "sbert_score": 0.1169,
+    "rdf2vec_task_cosine": 0.7943
+  },
+  {
+    "mechanic": "Take That",
+    "task": "Theory of Mind",
+    "blended_score": 0.3484,
+    "sbert_score": 0.1311,
+    "rdf2vec_task_cosine": 0.711
+  },
+  {
+    "mechanic": "Questions And Answers",
+    "task": "Working Memory",
+    "blended_score": 0.3477,
+    "sbert_score": 0.0984,
+    "rdf2vec_task_cosine": 0.8588
+  },
+  {
+    "mechanic": "Drawing",
+    "task": "Working Memory",
+    "blended_score": 0.3473,
+    "sbert_score": 0.1136,
+    "rdf2vec_task_cosine": 0.785
+  },
+  {
+    "mechanic": "Pattern Building",
+    "task": "Theory of Mind",
+    "blended_score": 0.3473,
+    "sbert_score": 0.108,
+    "rdf2vec_task_cosine": 0.8111
+  },
+  {
+    "mechanic": "Trick Taking",
+    "task": "Theory of Mind",
+    "blended_score": 0.3469,
+    "sbert_score": 0.1262,
+    "rdf2vec_task_cosine": 0.7235
+  },
+  {
+    "mechanic": "Highest Lowest Scoring",
+    "task": "Theory of Mind",
+    "blended_score": 0.3452,
+    "sbert_score": 0.1024,
+    "rdf2vec_task_cosine": 0.8236
+  },
+  {
+    "mechanic": "Acting",
+    "task": "Social Communication",
+    "blended_score": 0.3428,
+    "sbert_score": 0.117,
+    "rdf2vec_task_cosine": 0.7394
+  },
+  {
+    "mechanic": "Crayon Rail System",
+    "task": "Visuospatial Processing",
+    "blended_score": 0.3416,
+    "sbert_score": 0.1058,
+    "rdf2vec_task_cosine": 0.7835
+  },
+  {
+    "mechanic": "Force Commitment",
+    "task": "Theory of Mind",
+    "blended_score": 0.3413,
+    "sbert_score": 0.1048,
+    "rdf2vec_task_cosine": 0.7866
+  },
+  {
+    "mechanic": "Command Cards",
+    "task": "Theory of Mind",
+    "blended_score": 0.3408,
+    "sbert_score": 0.1142,
+    "rdf2vec_task_cosine": 0.7389
+  },
+  {
+    "mechanic": "Turn Order Progressive",
+    "task": "Executive Planning",
+    "blended_score": 0.3395,
+    "sbert_score": 0.1126,
+    "rdf2vec_task_cosine": 0.7376
+  },
+  {
+    "mechanic": "Roles With Asymmetric Information",
+    "task": "Working Memory",
+    "blended_score": 0.3354,
+    "sbert_score": 0.0863,
+    "rdf2vec_task_cosine": 0.8336
+  },
+  {
+    "mechanic": "Questions And Answers",
+    "task": "Social Communication",
+    "blended_score": 0.3335,
+    "sbert_score": 0.1095,
+    "rdf2vec_task_cosine": 0.7124
+  },
+  {
+    "mechanic": "Campaign Battle Card Driven",
+    "task": "Working Memory",
+    "blended_score": 0.3331,
+    "sbert_score": 0.1018,
+    "rdf2vec_task_cosine": 0.7459
+  },
+  {
+    "mechanic": "Spelling",
+    "task": "Executive Planning",
+    "blended_score": 0.3327,
+    "sbert_score": 0.1058,
+    "rdf2vec_task_cosine": 0.7243
+  },
+  {
+    "mechanic": "Acting",
+    "task": "Working Memory",
+    "blended_score": 0.3316,
+    "sbert_score": 0.0875,
+    "rdf2vec_task_cosine": 0.8024
+  },
+  {
+    "mechanic": "Flicking",
+    "task": "Theory of Mind",
+    "blended_score": 0.331,
+    "sbert_score": 0.1049,
+    "rdf2vec_task_cosine": 0.717
+  },
+  {
+    "mechanic": "Spelling",
+    "task": "Theory of Mind",
+    "blended_score": 0.3295,
+    "sbert_score": 0.0944,
+    "rdf2vec_task_cosine": 0.7562
+  },
+  {
+    "mechanic": "Action Timer",
+    "task": "Visuospatial Processing",
+    "blended_score": 0.3256,
+    "sbert_score": 0.0767,
+    "rdf2vec_task_cosine": 0.8127
+  },
+  {
+    "mechanic": "Action Event",
+    "task": "Working Memory",
+    "blended_score": 0.3249,
+    "sbert_score": 0.0859,
+    "rdf2vec_task_cosine": 0.7648
+  },
+  {
+    "mechanic": "Campaign Battle Card Driven",
+    "task": "Social Communication",
+    "blended_score": 0.323,
+    "sbert_score": 0.084,
+    "rdf2vec_task_cosine": 0.7615
+  },
+  {
+    "mechanic": "Simulation",
+    "task": "Theory of Mind",
+    "blended_score": 0.3229,
+    "sbert_score": 0.0906,
+    "rdf2vec_task_cosine": 0.7296
+  },
+  {
+    "mechanic": "Modular Board",
+    "task": "Visuospatial Processing",
+    "blended_score": 0.3218,
+    "sbert_score": 0.0806,
+    "rdf2vec_task_cosine": 0.7695
+  },
+  {
+    "mechanic": "Physical Removal",
+    "task": "Social Communication",
+    "blended_score": 0.3172,
+    "sbert_score": 0.055,
+    "rdf2vec_task_cosine": 0.8577
+  },
+  {
+    "mechanic": "Bingo",
+    "task": "Theory of Mind",
+    "blended_score": 0.3151,
+    "sbert_score": 0.0676,
+    "rdf2vec_task_cosine": 0.7852
+  },
+  {
+    "mechanic": "Voting",
+    "task": "Working Memory",
+    "blended_score": 0.3142,
+    "sbert_score": 0.0564,
+    "rdf2vec_task_cosine": 0.8314
+  },
+  {
+    "mechanic": "Paper And Pencil",
+    "task": "Theory of Mind",
+    "blended_score": 0.314,
+    "sbert_score": 0.0683,
+    "rdf2vec_task_cosine": 0.7745
+  },
+  {
+    "mechanic": "Physical Removal",
+    "task": "Working Memory",
+    "blended_score": 0.3122,
+    "sbert_score": 0.0788,
+    "rdf2vec_task_cosine": 0.7137
+  },
+  {
+    "mechanic": "Critical Hits And Failures",
+    "task": "Visuospatial Processing",
+    "blended_score": 0.3112,
+    "sbert_score": 0.0545,
+    "rdf2vec_task_cosine": 0.8202
+  },
+  {
+    "mechanic": "Traitor Game",
+    "task": "Working Memory",
+    "blended_score": 0.3109,
+    "sbert_score": 0.0516,
+    "rdf2vec_task_cosine": 0.8315
+  },
+  {
+    "mechanic": "Matching",
+    "task": "Theory of Mind",
+    "blended_score": 0.3104,
+    "sbert_score": 0.0666,
+    "rdf2vec_task_cosine": 0.7588
+  },
+  {
+    "mechanic": "Chaining",
+    "task": "Theory of Mind",
+    "blended_score": 0.3097,
+    "sbert_score": 0.0602,
+    "rdf2vec_task_cosine": 0.7836
+  },
+  {
+    "mechanic": "Speed Matching",
+    "task": "Fluid Intelligence",
+    "blended_score": 0.309,
+    "sbert_score": 0.0591,
+    "rdf2vec_task_cosine": 0.7841
+  },
+  {
+    "mechanic": "Voting",
+    "task": "Theory of Mind",
+    "blended_score": 0.3078,
+    "sbert_score": 0.0503,
+    "rdf2vec_task_cosine": 0.8171
+  },
+  {
+    "mechanic": "Induction",
+    "task": "Theory of Mind",
+    "blended_score": 0.3063,
+    "sbert_score": 0.0542,
+    "rdf2vec_task_cosine": 0.7891
+  },
+  {
+    "mechanic": "Traitor Game",
+    "task": "Theory of Mind",
+    "blended_score": 0.3051,
+    "sbert_score": 0.0552,
+    "rdf2vec_task_cosine": 0.7767
+  },
+  {
+    "mechanic": "Prisoners Dilemma",
+    "task": "Working Memory",
+    "blended_score": 0.3035,
+    "sbert_score": 0.0574,
+    "rdf2vec_task_cosine": 0.7552
+  },
+  {
+    "mechanic": "Chit Pull System",
+    "task": "Theory of Mind",
+    "blended_score": 0.3027,
+    "sbert_score": 0.0495,
+    "rdf2vec_task_cosine": 0.7868
+  },
+  {
+    "mechanic": "Turn Order Role Order",
+    "task": "Cognitive Flexibility",
+    "blended_score": 0.3025,
+    "sbert_score": 0.0677,
+    "rdf2vec_task_cosine": 0.701
+  },
+  {
+    "mechanic": "Auction Turn Order Until Pass",
+    "task": "Social Communication",
+    "blended_score": 0.3024,
+    "sbert_score": 0.0649,
+    "rdf2vec_task_cosine": 0.7129
+  },
+  {
+    "mechanic": "Prisoners Dilemma",
+    "task": "Social Communication",
+    "blended_score": 0.302,
+    "sbert_score": 0.0292,
+    "rdf2vec_task_cosine": 0.877
+  },
+  {
+    "mechanic": "Line Drawing",
+    "task": "Working Memory",
+    "blended_score": 0.3017,
+    "sbert_score": 0.0638,
+    "rdf2vec_task_cosine": 0.7134
+  },
+  {
+    "mechanic": "Deck Bag And Pool Building",
+    "task": "Working Memory",
+    "blended_score": 0.3005,
+    "sbert_score": 0.0499,
+    "rdf2vec_task_cosine": 0.7703
+  },
+  {
+    "mechanic": "Induction",
+    "task": "Fluid Intelligence",
+    "blended_score": 0.3003,
+    "sbert_score": 0.0584,
+    "rdf2vec_task_cosine": 0.7296
+  }
+]
